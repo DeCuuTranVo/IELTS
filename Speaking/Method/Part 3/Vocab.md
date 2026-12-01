@@ -1,0 +1,9 @@
+- adopt different attitudes from
+- sense of responsibility
+- behave carelessly
+- cause them problems
+- change their lives in positive ways
+- set up a social networking account
+- the wisdom of the elders
+- gain plenty of knowledge
+- from experiences in life
